@@ -1,0 +1,4 @@
+INFO    2025-11-15 12:00:07,864 [main] testcase.Testproperties  - Locator properties files uploaded
+INFO    2025-11-15 12:00:07,866 [main] testcase.Testproperties  - chrome browser launched
+INFO    2025-11-15 12:00:07,866 [main] testcase.Testproperties  - entering username as trainer@way2automation.com
+INFO    2025-11-15 12:00:07,866 [main] testcase.Testproperties  - test execution completed
