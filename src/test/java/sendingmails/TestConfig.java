@@ -7,7 +7,7 @@ public class TestConfig{
 	
 	public static String server="smtp.gmail.com";
 	public static String from = "vigneshpalani100@gmail.com";
-	public static String password = "vten xgyl fjbu xren";
+	public static String password = "vken xgkl fsbu xgtn";
 	public static String[] to ={"vigneshpalani100@gmail.com","vigneshpalani.g@gmail.com"};
 	public static String subject = "Test Report";
 	
